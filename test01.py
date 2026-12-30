@@ -1,3 +1,3 @@
 q = 11
-
-print(q)
+a = q + 2
+print(a)
